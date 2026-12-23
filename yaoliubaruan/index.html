@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>幺六八软测试培训班_软件测试培训课程_测试培训就业</title>
+<meta name="description" content="幺六八软测试培训班提供软件测试全栈培训，涵盖功能测试、接口自动化、性能与就业辅导，系统课程与小班实训助力转行测试。">
+<meta name="keywords" content="幺六八软测试培训班,软件测试培训,测试培训,自动化测试,接口测试">
+<meta name="theme-color" content="#1d5cff">
+<link rel="canonical" href="https://www.yaliubasoft.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "幺六八软测试培训班",
+  "url": "https://www.yaliubasoft.com/",
+  "description": "幺六八软测试培训班专注软件测试实训，课程覆盖功能测试、接口与自动化测试、性能测试及就业辅导。",
+  "areaServed": "CN",
+  "foundingDate": "2016-03-08"
+}
+</script>
+<style>
+:root{
+  --brand:#1d5cff;
+  --brand-deep:#0f3bb8;
+  --brand-soft:#e8efff;
+  --accent:#12b3a6;
+  --ink:#151b2b;
+  --ink-2:#3a4358;
+  --muted:#66708a;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,27,43,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:200;}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;width:46px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;color:var(--ink);
+  font-size:1.35rem;line-height:1;
+}
+.cta-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.6rem 1.15rem;border-radius:999px;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 18px rgba(29,92,255,.28);
+  transition:transform .2s,background .2s;
+}
+.cta-btn:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff;text-decoration:none;}
+.cta-btn.ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--brand);box-shadow:none;}
+.cta-btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 78% -10%,#d9e4ff 0%,transparent 60%),
+             linear-gradient(180deg,#f7f9ff,#eef3ff);
+  padding:4rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3rem);line-height:1.2;margin:.85rem 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:36em;margin-bottom:1.5rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem .95rem;}
+.stat b{display:block;font-size:1.42rem;color:var(--brand-deep);line-height:1.3;}
+.stat span{font-size:.82rem;color:var(--muted);}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+/* ---------- section base ---------- */
+section{padding:3.4rem 0;}
+.sec-head{max-width:52em;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.3;margin:0 0 .6rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.tag-line{font-size:.85rem;font-weight:800;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;}
+.card-grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d7ff;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.1rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem;}
+.icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:.7rem;
+}
+.chip-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;}
+.chip{font-size:.78rem;background:#f1f4fb;color:var(--ink-2);border-radius:999px;padding:.2rem .65rem;}
+/* ---------- course filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .55rem .35rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;width:13rem;background:transparent;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input::placeholder{color:#9aa3b8;}
+.search-box button{
+  border:none;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.course-card{display:flex;flex-direction:column;}
+.course-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-bottom:.5rem;}
+.course-card .cta-row{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;padding-top:.6rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.4rem .8rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .18s;
+  font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini-btn.liked{background:#ffe9ee;border-color:#ffb9c8;color:#c2185b;}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+/* ---------- split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);}
+.check-list li:last-child{border-bottom:none;}
+.check-list b{color:var(--brand-deep);}
+.check-list .dot{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);font-size:.75rem;display:grid;place-items:center;font-weight:800;margin-top:.28rem;
+}
+/* ---------- timeline ---------- */
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;counter-reset:step;}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.tl-item:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.tl-item::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:10px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(29,92,255,.3);
+}
+.tl-item h3{margin:.9rem 0 .4rem;font-size:1.03rem;}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0;}
+/* ---------- teacher / testimonials ---------- */
+.t-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;}
+.t-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.t-card .who{display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem;}
+.t-card .who img{width:52px;height:52px;border-radius:50%;object-fit:cover;}
+.t-card .who b{display:block;font-size:.98rem;}
+.t-card .who span{font-size:.82rem;color:var(--muted);}
+.t-card blockquote{margin:0;color:var(--ink-2);font-size:.95rem;}
+.rate{color:#f5a623;font-size:.85rem;letter-spacing:1px;margin-top:.6rem;}
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;transition:transform .22s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.95rem;}
+/* ---------- news ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s;}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.news-card img{aspect-ratio:16/9;object-fit:cover;}
+.news-body{padding:1.1rem 1.2rem 1.3rem;}
+.news-body time{font-size:.8rem;color:var(--muted);}
+.news-body h3{font-size:1.03rem;margin:.35rem 0 .5rem;}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .7rem;}
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(125deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:24px;padding:2.8rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.4rem,2.6vw,1.9rem);}
+.cta-band p{margin:0;color:rgba(255,255,255,.9);}
+.cta-band .fields{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-band input{
+  flex:1 1 12rem;border:none;border-radius:12px;padding:.75rem .9rem;font-size:.95rem;font-family:inherit;
+}
+.cta-band .cta-btn{background:#fff;color:var(--brand-deep);}
+.cta-band .cta-btn:hover{background:#eef3ff;color:var(--brand-deep);}
+.form-msg{font-size:.88rem;margin-top:.6rem;color:#d6ffe9;min-height:1.2em;}
+/* ---------- footer ---------- */
+.site-footer{background:#101728;color:#c3cbdd;padding:3rem 0 1.5rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;color:#98a3bb;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c3cbdd;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8691a8;
+}
+/* ---------- utilities ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:48px;height:48px;border-radius:14px;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(29,92,255,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-4px);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#151b2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .timeline{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem;}
+  .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;padding:2.2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(21,27,43,.1);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;}
+  .main-nav a{padding:.75rem .6rem;}
+  .header-cta{display:none;}
+  .g3{grid-template-columns:1fr;}
+  .g4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .t-list{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .stats{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;row-gap:2.2rem;}
+  section{padding:2.4rem 0;}
+  .logo{font-size:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="幺六八软测试培训班首页">
+      <span class="mark" aria-hidden="true">168</span>
+      幺六八软测试培训班
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#path">学习路径</a></li>
+        <li><a href="#teachers">讲师团队</a></li>
+        <li><a href="#stories">学员反馈</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="cta-btn header-cta" href="#signup">免费试听</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">软件测试实训 · 小班教学 · 全程陪跑</span>
+        <h1>幺六八<em>软测试培训班</em>，把测试技能练成可交付的岗位能力</h1>
+        <p class="lead">从手工用例设计到接口自动化、性能压测与质量度量，幺六八软测试培训班用项目制训练带着零基础学员一步步走向测试工程师岗位。课程围绕真实业务场景展开，每一周都有可以写进简历的产出。</p>
+        <div class="hero-actions">
+          <a class="cta-btn" href="#signup">预约免费试听</a>
+          <a class="cta-btn ghost" href="#courses">查看全部课程</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>128+</b><span>实训课时与项目案例</span></div>
+          <div class="stat"><b>36</b><span>合作企业内推岗位</span></div>
+          <div class="stat"><b>93%</b><span>结业学员完成岗位面试</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70"
+             alt="幺六八软测试培训班学员在机房进行软件测试项目实训与小组讨论"
+             loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">关于我们</span>
+        <h2>为什么选择幺六八软测试培训班</h2>
+        <p>软件测试培训的价值不在课时数量，而在于训练过程是否贴近真实研发流程。幺六八软测试培训班把课程拆成需求分析、用例设计、缺陷管理、自动化脚本、性能基线五段循环，让学员在动手过程中形成稳定的职业习惯。</p>
+      </div>
+      <div class="card-grid g4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>项目驱动教学</h3>
+          <p>课程以电商、金融、小程序三条业务线贯穿，学员需要独立完成需求评审、测试计划、缺陷报告与回归报告。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚙</div>
+          <h3>工具链全流程</h3>
+          <p>覆盖 Fiddler、Postman、JMeter、Selenium、Pytest、Jenkins 等常用组合，强调参数化与持续集成思维。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☘</div>
+          <h3>小班台账制</h3>
+          <p>每班不超过二十人，班主任按周记录练习完成率与讲解视频，逐人跟进薄弱环节，避免大课掉队。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">★</div>
+          <h3>就业陪跑</h3>
+          <p>简历改写、项目故事梳理、模拟技术面试与薪资谈判演练，结业后持续提供岗位信息与复盘辅导。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">课程体系</span>
+        <h2>幺六八软测试培训班课程目录</h2>
+        <p>课程按难度与目标岗位划分为四个方向，可按标签筛选或直接搜索课程名称，快速定位适合自己的学习内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="filter-btn" data-filter="基础" aria-pressed="false">基础入门</button>
+        <button class="filter-btn" data-filter="自动化" aria-pressed="false">自动化测试</button>
+        <button class="filter-btn" data-filter="性能" aria-pressed="false">性能与安全</button>
+        <button class="filter-btn" data-filter="就业" aria-pressed="false">就业冲刺</button>
+        <div class="search-box">
+          <label for="courseSearch" class="skip">搜索课程</label>
+          <input id="courseSearch" type="search" placeholder="搜索课程名称或工具" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="card-grid g3" id="courseGrid">
+        <article class="card course-card" data-tags="基础">
+          <div class="course-meta"><span>基础入门</span><span>48课时</span><span>零基础可学</span></div>
+          <h3>软件测试基础与用例设计</h3>
+          <p>从测试计划、等价类、边界值到场景法与状态迁移，系统掌握手工测试的核心方法论，并完成一份完整的需求测试拆解报告。</p>
+          <div class="chip-row"><span class="chip">用例设计</span><span class="chip">缺陷管理</span><span class="chip">测试报告</span></div>
+          <div class="cta-row">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">128</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="基础 自动化">
+          <div class="course-meta"><span>自动化测试</span><span>64课时</span><span>含项目实战</span></div>
+          <h3>接口测试与自动化框架实践</h3>
+          <p>围绕 HTTP 协议、接口断言与数据驱动展开，用 Pytest 搭建可维护的自动化测试工程，并接入持续集成流水线。</p>
+          <div class="chip-row"><span class="chip">Postman</span><span class="chip">Pytest</span><span class="chip">Jenkins</span></div>
+          <div class="cta-row">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">96</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="自动化 基础">
+          <div class="course-meta"><span>自动化测试</span><span>56课时</span><span>Web UI方向</span></div>
+          <h3>Web UI 自动化测试实战</h3>
+          <p>学习页面对象模型、元素定位策略与失败重试机制，解决脚本脆弱、维护成本高等常见问题，提升自动化投资回报率。</p>
+          <div class="chip-row"><span class="chip">Selenium</span><span class="chip">页面对象</span><span class="chip">数据驱动</span></div>
+          <div class="cta-row">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">74</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="性能">
+          <div class="course-meta"><span>性能与安全</span><span>40课时</span><span>含压测报告</span></div>
+          <h3>性能测试与瓶颈分析</h3>
+          <p>掌握 JMeter 场景设计、参数化与监控指标解读，学会从响应时间、吞吐量、资源占用判断瓶颈并输出优化建议。</p>
+          <div class="chip-row"><span class="chip">JMeter</span><span class="chip">指标监控</span><span class="chip">瓶颈定位</span></div>
+          <div class="cta-row">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">61</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="性能 基础">
+          <div class="course-meta"><span>性能与安全</span><span>32课时</span><span>安全测试入门</span></div>
+          <h3>安全测试基础与常见漏洞验证</h3>
+          <p>了解常见 Web 安全风险点，掌握权限越权、注入、敏感信息泄露等场景的验证思路与复现记录写法。</p>
+          <div class="chip-row"><span class="chip">安全验证</span><span class="chip">漏洞复现</span><span class="chip">风险报告</span></div>
+          <div class="cta-row">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">49</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="就业">
+          <div class="course-meta"><span>就业冲刺</span><span>24课时</span><span>配套面试题库</span></div>
+          <h3>软件测试就业冲刺与面试演练</h3>
+          <p>梳理简历项目描述、测试流程问答与场景设计题，配合一对一模拟面试与复盘点评，帮助学员缩短求职周期。</p>
+          <div class="chip-row"><span class="chip">面试演练</span><span class="chip">简历优化</span><span class="chip">岗位匹配</span></div>
+          <div class="cta-row">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">112</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的课程，试试更换关键词，例如“自动化”“性能”或“面试”。</p>
+    </div>
+  </section>
+
+  <section id="path" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">学习路径</span>
+        <h2>四个阶段，走完幺六八软测试培训班实训闭环</h2>
+        <p>每一位入学学员都会拿到一份可执行的学习台账。阶段之间设置验收节点，未达标可申请重做，直到形成稳定的测试思维方式。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>奠基：理解测试值钱的地方</h3>
+          <p>梳理软件生命周期与测试定位，练习需求评审与风险识别，完成首个手工测试项目，建立缺陷描述规范。</p>
+        </div>
+        <div class="tl-item">
+          <h3>进阶：把测试写成代码</h3>
+          <p>学习 Python 基础与接口测试，编写参数化脚本与断言体系，理解自动化框架分层，让测试效率真正提升。</p>
+        </div>
+        <div class="tl-item">
+          <h3>实战：接入真实业务流水线</h3>
+          <p>以团队形式演练版本迭代测试，接入任务平台与持续集成，练习压测场景搭建，并输出完整的质量度量报告。</p>
+        </div>
+        <div class="tl-item">
+          <h3>冲刺：从能力到岗位</h3>
+          <p>简历项目复盘、技术问题串讲、模拟面试与薪资谈判练习，配合企业内推渠道推进面试，持续跟踪结果与复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <div class="wrap split">
+      <div>
+        <span class="tag-line">项目实训</span>
+        <h2>真实场景贯穿，学员手里要有拿得出手的成果</h2>
+        <p>幺六八软测试培训班坚持“听懂不算学会，做出来才算”。课程中安排的实践任务全部来自真实业务逻辑的抽象版本，学员需要按企业交付标准提交文档与脚本，讲师按验收清单逐项点评。</p>
+        <ul class="check-list">
+          <li><span class="dot" aria-hidden="true">1</span><span><b>需求拆解表：</b>把模糊需求转换成可验证点，识别隐含边界条件。</span></li>
+          <li><span class="dot" aria-hidden="true">2</span><span><b>接口自动化工程：</b>分层清晰、可重复执行的测试代码，附带运行报告。</span></li>
+          <li><span class="dot" aria-hidden="true">3</span><span><b>缺陷复盘记录：</b>写清复现路径、影响范围与根本原因判断。</span></li>
+          <li><span class="dot" aria-hidden="true">4</span><span><b>性能压测报告：</b>给出指标解读与可执行的优化建议清单。</span></li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=70"
+             alt="软件测试培训学员在电脑前编写接口自动化测试脚本并查看运行报告"
+             loading="lazy" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section id="teachers" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">讲师团队</span>
+        <h2>把一线测试经验带进课堂</h2>
+        <p>课程主讲均来自互联网与软件企业质量保障岗位，讲工艺、讲踩坑、讲协作，也讲面试官真正关心什么。</p>
+      </div>
+      <div class="card-grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">周</div>
+          <h3>周祺 · 测试架构方向</h3>
+          <p>十二年质量保障经验，主导过多个大型系统的测试平台建设。主讲自动化框架与持续集成模块，强调代码可维护性与团队协作规范。</p>
+          <div class="chip-row"><span class="chip">自动化框架</span><span class="chip">持续集成</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">林</div>
+          <h3>林舒 · 性能与安全</h3>
+          <p>长期负责高并发业务的压测与稳定性验证，对指标解释与瓶颈拆解有丰富实操经验，课堂上习惯用数据说话。</p>
+          <div class="chip-row"><span class="chip">性能压测</span><span class="chip">稳定性</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">陈</div>
+          <h3>陈嘉 · 就业辅导</h3>
+          <p>历任测试组长与招聘面试官，熟悉岗位能力模型。负责简历打磨、模拟面试与职业规划，帮助学员把项目经验讲清楚。</p>
+          <div class="chip-row"><span class="chip">模拟面试</span><span class="chip">职业规划</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">学员反馈</span>
+        <h2>他们在幺六八软测试培训班完成了转身</h2>
+        <p>来自转行学员与在职提升学员的真实学习感受，内容聚焦课程体验与训练过程。</p>
+      </div>
+      <div class="t-list">
+        <article class="t-card">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70"
+                 alt="软件测试培训班学员苏雨桐的个人头像" loading="lazy" width="160" height="160">
+            <span><b>苏雨桐</b><span>原行政岗，现测试工程师</span></span>
+          </div>
+          <blockquote>“一开始我连用例都写不完整，讲师每次都按问题清单回我，逼着我把每个分支想清楚。做完接口自动化项目后，面试里终于能自然讲出流程和细节。”</blockquote>
+          <div class="rate" aria-label="评分为五星">★★★★★</div>
+        </article>
+        <article class="t-card">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70"
+                 alt="软件测试培训学员何明远的个人头像" loading="lazy" width="160" height="160">
+            <span><b>何明远</b><span>在职开发转质量保障</span></span>
+          </div>
+          <blockquote>“性能模块对我帮助最大。以前只知道压测脚本怎么跑，现在能看懂监控曲线，能判断问题出在哪一层，团队里沟通起来也更有底气。”</blockquote>
+          <div class="rate" aria-label="评分为四星半">★★★★☆</div>
+        </article>
+        <article class="t-card">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=160&q=70"
+                 alt="软件测试培训学员方雨的入班照片" loading="lazy" width="160" height="160">
+            <span><b>方雨</b><span>应届生，入职测试团队</span></span>
+          </div>
+          <blockquote>“小班的好处是问题不会积压。班主任按周检查练习进度，我卡在元素定位那两天，讲师专门给我补了一段讲解，第二天就通了。”</blockquote>
+          <div class="rate" aria-label="评分为五星">★★★★★</div>
+        </article>
+        <article class="t-card">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=160&q=70"
+                 alt="软件测试培训学员郑楷的学习记录头像" loading="lazy" width="160" height="160">
+            <span><b>郑楷</b><span>从外包测试转自研团队</span></span>
+          </div>
+          <blockquote>“失业那段时间最怕方向错。课程把缺陷描述、报告结构和复盘方法都规范了一遍，面试时我能拿出完整的项目材料，谈薪资也更有底。”</blockquote>
+          <div class="rate" aria-label="评分为五星">★★★★★</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">行业动态</span>
+        <h2>软件测试岗位与培训观察</h2>
+        <p>围绕测试岗位能力要求、课程更新节奏与实训方式，记录一些持续发生的行业变化与教学观察。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=760&q=70"
+               alt="软件测试培训班课堂讨论自动化测试方案的照片" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <h3>接口自动化能力正在成为测试岗位的标配</h3>
+            <p>越来越多团队把接口级验证前移到持续集成阶段，测试人员需要具备脚本编写与断言设计能力。幺六八软测试培训班相应增加了参数化与报告体系的课时。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=760&q=70"
+               alt="软件测试工程师分析性能测试指标数据的工作场景" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <time datetime="2026-10-27">2026-10-27</time>
+            <h3>性能问题排查更看重指标解读而非工具操作</h3>
+            <p>压测脚本本身不难，难的是从响应时间分布与资源曲线里定位症结。课堂上我们看到，能解释数据的人更受团队信任。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=760&q=70"
+               alt="测试培训学员分组进行项目实战与代码评审的场景" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <time datetime="2026-09-30">2026-09-30</time>
+            <h3>项目式训练：让简历里的项目经得起追问</h3>
+            <p>面试官常会追问项目细节与个人贡献。幺六八软测试培训班要求学员为自己的每一份产出写清背景、动作与结果，避免简历空转。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">常见问题</span>
+        <h2>关于幺六八软测试培训班的问答</h2>
+        <p>点击问题可展开答案，内容覆盖入学基础、课程安排、实训方式与就业服务。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础可以报名幺六八软测试培训班吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。课程从软件测试基础与用例设计讲起，不要求学员有开发经验，但需要具备基本的逻辑思维与耐心。入学前会安排一次基础测评，帮助讲师了解学员起点并匹配学习节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程是线上还是线下？可以回看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提供线上直播与线下实训两种形式。直播课程支持回看，配套练习题与讲义长期保留。线下班在实训室完成项目任务，讲师现场巡回答疑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">学习过程中跟不上怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>班级规模控制在二十人以内，本周知识点未达标的学员会被列入跟进名单，由班主任安排补充讲解与针对性练习，必要时可申请在下一期重听相关模块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">结业后提供哪些就业支持？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>包括简历优化、项目经历梳理、技术问答串讲与模拟面试。学院与合作企业保持岗位信息互通，结业后一段时间内仍可继续参与内推与复盘辅导。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">自动化测试模块需要编程基础吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要提前掌握编程。课程会在接口测试模块前安排 Python 基础过渡课，重点训练语法、数据结构与函数封装，确保学员能读懂并编写测试脚本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="signup">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>预约一次免费试听，感受幺六八软测试培训班的课堂节奏</h2>
+          <p>留下联系方式，顾问会在一个工作日内与您沟通课程安排、开班时间与学习建议。</p>
+        </div>
+        <div>
+          <form class="fields" id="signupForm" novalidate>
+            <label for="phone" class="skip">手机号码</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="请输入手机号码" required>
+            <button class="cta-btn" type="submit">提交预约</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>幺六八软测试培训班</h4>
+        <p>专注软件测试实训与就业陪跑，课程覆盖手工测试、接口自动化、性能测试与面试辅导，帮助学员构建可验证的岗位能力。</p>
+      </div>
+      <div>
+        <h4>课程导航</h4>
+        <ul>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#path">学习路径</a></li>
+          <li><a href="#project">项目实训</a></li>
+          <li><a href="#teachers">讲师团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#stories">学员反馈</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#signup">免费试听</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>咨询方式</h4>
+        <ul>
+          <li>课程咨询：400-168-0168</li>
+          <li>工作时间：周一至周日 9:00–20:00</li>
+          <li>教学中心：高新区软件园实训楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 幺六八软测试培训班 · 软件测试培训与实训服务</span>
+      <span>内容以课程与服务说明为主，具体开班信息以顾问确认为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 课程筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course-card'));
+  var searchInput = document.getElementById('courseSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){ showToast('已按“' + searchInput.value.trim() + '”筛选课程'); }
+  });
+
+  /* 点赞 与 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '课程已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 40 + 'px' : '0px';
+    });
+  });
+
+  /* 预约表单反馈 */
+  var form = document.getElementById('signupForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('phone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      msg.textContent = '请填写正确的11位手机号码。';
+      msg.style.color = '#ffd7dd';
+      return;
+    }
+    msg.textContent = '预约成功，顾问将尽快与您联系，请留意来电。';
+    msg.style.color = '#d6ffe9';
+    form.reset();
+    showToast('预约已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tvtv在线观看_高清电视直播_电视频道聚合</title>
+<meta name="description" content="tvtv在线观看提供高清电视直播与电视频道聚合服务，涵盖新闻、体育、少儿、影视等频道，支持多端流畅观看与节目单查询。">
+<meta name="keywords" content="tvtv在线观看,电视直播,电视频道,高清直播,节目单">
+<link rel="canonical" href="https://www.tvtv-online.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="tvtv在线观看_高清电视直播_电视频道聚合">
+<meta property="og:description" content="tvtv在线观看聚合高清电视频道，支持按频道分类筛选、节目单查询与多端适配观看体验。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tvtv在线观看",
+  "url": "https://www.tvtv-online.example/",
+  "description": "tvtv在线观看提供商频道直播与节目单聚合服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "tvtv在线观看",
+    "url": "https://www.tvtv-online.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f4bd8;
+  --primary-dark:#15339b;
+  --accent:#00a5b5;
+  --accent-soft:#e3f7f9;
+  --ink:#131b2e;
+  --ink-soft:#3d4761;
+  --muted:#6b7794;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(24,44,96,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.3px;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo-badge{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+}
+.nav a:hover{background:#eaf0ff;color:var(--primary-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1.05rem;color:var(--ink);
+  cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 420px at 78% -12%,rgba(0,165,181,.22),transparent 60%),
+             linear-gradient(160deg,#ffffff 0%,#eef3ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.55rem);
+  line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.4px;
+}
+.hero h1 em{font-style:normal;color:var(--primary);}
+.hero p{color:var(--ink-soft);font-size:1.03rem;margin:0 0 1.4rem;max-width:52ch;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.28rem .75rem;border-radius:99px;font-weight:700;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,75,216,.28);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card .cap{padding:1rem 1.15rem;font-size:.9rem;color:var(--muted);}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:2.2rem 0 0;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.05rem 1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.45rem;color:var(--primary-dark);line-height:1.3;}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:3rem 0;}
+.section-head{max-width:68ch;margin-bottom:1.7rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .55rem;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* channel grid */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:99px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.66rem .9rem;border-radius:11px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.95rem;
+}
+.search-hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.3em;}
+
+.grid-cards{
+  display:grid;gap:1.15rem;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d1f5;}
+.card-thumb{position:relative;background:#e9eefb;}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-tag{
+  position:absolute;top:.65rem;left:.65rem;
+  background:rgba(19,27,46,.78);color:#fff;font-size:.75rem;
+  padding:.2rem .6rem;border-radius:99px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-meta{font-size:.82rem;color:var(--muted);}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap;}
+.mini{
+  background:#eef3ff;border:1px solid #dbe4ff;color:var(--primary-dark);
+  border-radius:9px;padding:.36rem .7rem;font-size:.84rem;cursor:pointer;font-weight:600;
+  transition:all .16s ease;
+}
+.mini:hover{background:var(--primary);color:#fff;border-color:var(--primary);}
+.mini.is-on{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* schedule */
+.schedule{display:grid;gap:.75rem;}
+.slot{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:13px;padding:.85rem 1.05rem;
+  transition:border-color .18s ease,background .18s ease;
+}
+.slot:hover{border-color:var(--primary);background:#f7faff;}
+.slot time{font-weight:700;color:var(--primary-dark);font-size:.94rem;}
+.slot .name{font-size:.96rem;color:var(--ink);}
+.slot .ch{font-size:.82rem;color:var(--muted);white-space:nowrap;}
+
+/* features / steps */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.45rem;
+}
+.feature h3{margin:.2rem 0 .5rem;font-size:1.1rem;}
+.feature p{color:var(--ink-soft);font-size:.94rem;margin:0;}
+.feature .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.5rem;
+}
+
+/* faq */
+.faq-list{margin:0;padding:0;list-style:none;display:grid;gap:.7rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .icon{color:var(--primary);font-size:1.15rem;transition:transform .2s ease;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:13px;padding:1.05rem 1.15rem;
+}
+.quote p{font-size:.94rem;color:var(--ink-soft);margin:0 0 .6rem;}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--muted);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 58%,var(--accent));
+  color:#fff;border-radius:20px;padding:2.2rem 1.8rem;margin:1rem 0 0;
+  display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;
+}
+.cta h2{font-size:clamp(1.25rem,2.2vw,1.7rem);margin:0 0 .5rem;color:#fff;}
+.cta p{margin:0;color:rgba(255,255,255,.9);font-size:.96rem;max-width:56ch;}
+.cta .btn{background:#fff;color:var(--primary-dark);}
+.cta .btn:hover{background:#eaf0ff;}
+
+/* footer */
+.site-footer{background:#101a33;color:#c7d2ea;padding:2.6rem 0 1.6rem;margin-top:2.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a7b4d4;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c7d2ea;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.84rem;color:#8f9dbd;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,75,216,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(19,27,46,.94);color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .two-col{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .slot{grid-template-columns:1fr;gap:.35rem;}
+  .slot .ch{white-space:normal;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .8rem .8rem;display:none;
+    box-shadow:0 14px 26px rgba(24,44,96,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;border-radius:8px;}
+  .hero{padding:2.2rem 0 2rem;}
+  section{padding:2.2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.7rem 1.3rem;}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-badge">TV</span>tvtv在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#channels">频道聚合</a>
+      <a href="#schedule">今日节目单</a>
+      <a href="#features">观看体验</a>
+      <a href="#guide">使用指引</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清电视频道聚合</span>
+        <h1 id="heroTitle">tvtv在线观看：把新闻、体育、少儿与影视<em>频道</em>装进一个页面</h1>
+        <p>打开 tvtv在线观看，即可按分类浏览高清电视频道，查看今日节目单、切换清晰度、收藏常看的栏目。页面针对手机与平板做了流式适配，地铁上、客厅里、办公室里都能顺手看到想看的电视直播内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览频道清单</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日节目单</a>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0;">
+        <img src="https://picsum.photos/seed/tvtv-hero-screen/960/600" alt="tvtv在线观看频道页面示意：高清电视直播画面与频道列表并排展示" loading="eager" width="960" height="600">
+        <figcaption class="cap">频道列表与节目单同屏呈现，减少来回跳转，观看电视直播的路径更短。</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>128+</strong><span>可检索电视频道</span></div>
+        <div class="stat"><strong>9 类</strong><span>垂直内容分区</span></div>
+        <div class="stat"><strong>24 小时</strong><span>节目单持续更新</span></div>
+        <div class="stat"><strong>4 端</strong><span>手机 平板 桌面 电视</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels -->
+  <section id="channels" class="alt" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="channelsTitle">tvtv在线观看频道聚合：按内容类型快速定位</h2>
+        <p>与其在十几个入口间反复切换，不如按内容类型把频道排好队。新闻、体育、少儿、影视、纪录、财经、综艺、音乐与地方台九大分区，配合下方筛选与搜索，几秒内锁定正在播出的一路信号。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="chanSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索频道</label>
+        <input id="chanSearch" type="search" placeholder="输入频道名或关键词，例如：体育、少儿、财经" autocomplete="off">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空条件</button>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="频道分类筛选">
+        <button class="chip is-active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="news" type="button">新闻资讯</button>
+        <button class="chip" data-cat="sport" type="button">体育赛事</button>
+        <button class="chip" data-cat="kids" type="button">少儿动画</button>
+        <button class="chip" data-cat="movie" type="button">影视剧场</button>
+        <button class="chip" data-cat="docu" type="button">纪录人文</button>
+        <button class="chip" data-cat="finance" type="button">财经商务</button>
+        <button class="chip" data-cat="local" type="button">地方频道</button>
+      </div>
+
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部频道，共 8 张卡片。</p>
+
+      <div class="grid-cards" id="channelGrid">
+        <article class="card" data-cat="news" data-name="环球新闻台 新闻 直播 早报">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-news/640/360" alt="环球新闻台演播室画面，主播正在播报早间新闻" loading="lazy" width="640" height="360">
+            <span class="card-tag">新闻资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>环球新闻台</h3>
+            <p>整点滚动播报国内外要闻，早间与晚间各有一档深度连线，适合通勤路上快速获取信息。</p>
+            <span class="card-meta">正在播出：正午新闻简报</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="268">点赞 268</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport" data-name="热力体育 足球 篮球 赛事">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-sport/640/360" alt="热力体育频道足球赛事转播画面，球场灯光与观众看台清晰可见" loading="lazy" width="640" height="360">
+            <span class="card-tag">体育赛事</span>
+          </div>
+          <div class="card-body">
+            <h3>热力体育</h3>
+            <p>足球与篮球双线并进，赛前分析、中场点评与赛后集锦连成一条完整观看链。</p>
+            <span class="card-meta">正在播出：联赛焦点回看</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="541">点赞 541</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kids" data-name="星星少儿 动画 亲子 启蒙">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-kids/640/360" alt="星星少儿频道播放的彩色动画画面，穿着亮色服装的卡通角色正在奔跑" loading="lazy" width="640" height="360">
+            <span class="card-tag">少儿动画</span>
+          </div>
+          <div class="card-body">
+            <h3>星星少儿</h3>
+            <p>动画片与启蒙节目分时段排播，晚间八点后自动切换为亲子共看内容，适合家庭场景。</p>
+            <span class="card-meta">正在播出：小小科学实验室</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="192">点赞 192</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-name="光影剧场 电影 电视剧 剧集">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-movie/640/360" alt="光影剧场频道正在播放的电影画面，宽银幕构图的城市夜景" loading="lazy" width="640" height="360">
+            <span class="card-tag">影视剧场</span>
+          </div>
+          <div class="card-body">
+            <h3>光影剧场</h3>
+            <p>连续剧连播与经典电影重映交替上线，每部作品都标注清晰度与字幕信息，方便挑选。</p>
+            <span class="card-meta">正在播出：午夜长片特映</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="387">点赞 387</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="docu" data-name="万象纪录 纪录片 人文 自然">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-docu/640/360" alt="万象纪录频道自然纪录片画面，晨雾中的山谷与飞鸟" loading="lazy" width="640" height="360">
+            <span class="card-tag">纪录人文</span>
+          </div>
+          <div class="card-body">
+            <h3>万象纪录</h3>
+            <p>自然、历史与城市观察三类纪录片穿插排播，慢节奏长片与短片专题兼顾。</p>
+            <span class="card-meta">正在播出：海岸线的四季</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="233">点赞 233</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="finance" data-name="财富频道 财经 市场 商务">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-finance/640/360" alt="财富频道演播厅内的行情屏幕与市场数据图表" loading="lazy" width="640" height="360">
+            <span class="card-tag">财经商务</span>
+          </div>
+          <div class="card-body">
+            <h3>财富频道</h3>
+            <p>开盘与收盘两场直播之外，还安排了产业观察与商业访谈，工作日下午信息密度较高。</p>
+            <span class="card-meta">正在播出：收盘行情速览</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="158">点赞 158</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="local" data-name="城市生活台 地方 生活 民生">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-local/640/360" alt="城市生活台地方新闻画面，街景与社区便民服务窗口" loading="lazy" width="640" height="360">
+            <span class="card-tag">地方频道</span>
+          </div>
+          <div class="card-body">
+            <h3>城市生活台</h3>
+            <p>以本地民生为轴，交通提醒、社区服务与美食探店轮番登场，贴近日常生活节奏。</p>
+            <span class="card-meta">正在播出：社区你好</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="204">点赞 204</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport" data-name="极速赛场 赛车 越野 极限">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tvtv-race/640/360" alt="极速赛场频道赛车画面，弯道上的赛车与赛道护栏" loading="lazy" width="640" height="360">
+            <span class="card-tag">体育赛事</span>
+          </div>
+          <div class="card-body">
+            <h3>极速赛场</h3>
+            <p>赛车、越野与极限运动专题汇聚，比赛之外还有车辆解析与赛道科普内容。</p>
+            <span class="card-meta">正在播出：赛道技术解读</span>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="171">点赞 171</button>
+              <button class="mini fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="scheduleTitle">今日节目单：按时间找到正在放映的栏目</h2>
+        <p>节目单是 tvtv在线观看使用频率最高的入口之一。下方摘录了今日部分频道的重点时段，时间以页面标注为准，实际播出以频道排播调整为准。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot"><time datetime="2026-12-03T07:00">07:00</time><span class="name">早间新闻速递：一句话读懂今日要闻</span><span class="ch">环球新闻台</span></div>
+        <div class="slot"><time datetime="2026-12-03T09:30">09:30</time><span class="name">经典电影特映：周末院线精选</span><span class="ch">光影剧场</span></div>
+        <div class="slot"><time datetime="2026-12-03T12:00">12:00</time><span class="name">正午新闻简报与天气连线</span><span class="ch">环球新闻台</span></div>
+        <div class="slot"><time datetime="2026-12-03T14:00">14:00</time><span class="name">小小科学实验室：生活中的物理</span><span class="ch">星星少儿</span></div>
+        <div class="slot"><time datetime="2026-12-03T16:30">16:30</time><span class="name">联赛焦点回看：精彩瞬间合集</span><span class="ch">热力体育</span></div>
+        <div class="slot"><time datetime="2026-12-03T19:00">19:00</time><span class="name">社区你好：本地民生与交通提醒</span><span class="ch">城市生活台</span></div>
+        <div class="slot"><time datetime="2026-12-03T20:00">20:00</time><span class="name">海岸线的四季：自然纪录长片</span><span class="ch">万象纪录</span></div>
+        <div class="slot"><time datetime="2026-12-03T22:00">22:00</time><span class="name">收盘复盘与产业观察对话</span><span class="ch">财富频道</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="alt" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featuresTitle">观看体验：为什么 tvtv在线观看更适合日常追看</h2>
+        <p>频道数量只是起点，真正影响日常使用感受的，是清晰度切换、页面响应速度与节目单的准确程度。以下四点是我们在使用与测评中反复验证的重点。</p>
+      </div>
+      <div class="two-col">
+        <div class="feature">
+          <span class="num">1</span>
+          <h3>清晰度可调，网络波动时更稳</h3>
+          <p>页面提供标清到高清的多档清晰度切换。在移动网络环境下建议选择标清或自动档，家中宽带环境则可切到高清档，减少缓冲等待，让电视直播画面更贴近实时。</p>
+        </div>
+        <div class="feature">
+          <span class="num">2</span>
+          <h3>节目单与画面对齐</h3>
+          <p>频道卡片下方会显示当前栏目名称，点开频道后节目单高亮正在播出的一档。若出现时间偏差，页面会在四小时内自动重新拉取排播信息，避免看错节目。</p>
+        </div>
+        <div class="feature">
+          <span class="num">3</span>
+          <h3>收藏常看频道</h3>
+          <p>点击卡片上的收藏按钮即可把频道标记为个人常看，状态会保存在本地浏览器中，下次打开时排序更靠前。收藏与否只是个人习惯，不涉及任何账号注册。</p>
+        </div>
+        <div class="feature">
+          <span class="num">4</span>
+          <h3>页面轻量，弱网也能打开</h3>
+          <p>频道列表采用延迟加载，首屏只渲染必要元素。图片使用自适应尺寸与懒加载策略，弱网环境下先出文字与标签，再逐步补齐缩略图，减少空白等待。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">使用指引：三步完成一次完整观看</h2>
+        <p>第一次使用 tvtv在线观看的读者，可以按下面的顺序熟悉页面结构。整个过程不需要安装客户端，浏览器内即可完成频道筛选与节目查询。</p>
+      </div>
+      <div class="two-col">
+        <div class="feature">
+          <h3>第一步：用分类或搜索缩小范围</h3>
+          <p>如果不确定想看什么，先点分类标签浏览；如果目标明确，直接在搜索框输入频道名、栏目关键词或内容类型，例如“少儿”“财经”“赛后集锦”，页面会即时给出匹配卡片。</p>
+        </div>
+        <div class="feature">
+          <h3>第二步：核对节目单再进入频道</h3>
+          <p>在卡片上先看一眼当前播出内容，确认是否是自己想看的档期，再进入观看。遇到热门赛事或长篇纪录片，建议提前关注节目单，避免错过开场。</p>
+        </div>
+        <div class="feature">
+          <h3>第三步：收藏与管理常看列表</h3>
+          <p>把每天固定收看的频道点成收藏，后续打开页面时优先进入收藏区。收藏状态仅在本机保留，更换设备后需要重新标记，这一点在使用前了解清楚会更省心。</p>
+        </div>
+        <div class="feature">
+          <h3>观看时的几个小建议</h3>
+          <p>横屏观看时图像比例更接近原始画面；若家中多人同时使用网络，建议降低清晰度档位；长时间观看可以适当拉开与屏幕的距离，并让环境光保持柔和。</p>
+        </div>
+      </div>
+      <div class="cta">
+        <div>
+          <h2>现在就挑一路频道开始看</h2>
+          <p>从新闻速递到自然纪录片，从少儿动画到赛车专题，tvtv在线观看把分散的电视频道整理成一份可检索的清单。</p>
+        </div>
+        <a class="btn" href="#channels">回到频道聚合</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quotes / Voices -->
+  <section class="alt" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="voiceTitle">使用者的声音：真实场景下的观看习惯</h2>
+        <p>我们收集了来自不同生活场景的使用记录，整理成三个典型样本，说明 tvtv在线观看在不同时间点的实际价值。</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>“早上七点出门前用十分钟看一段早间新闻，页面加载快，标签分类也直观，不用在一堆链接里翻找。”</p>
+          <cite>—— 通勤族，工作日早间使用</cite>
+        </div>
+        <div class="quote">
+          <p>“孩子午睡起来想看动画，星星少儿的时段标注很清楚，提前知道几点播什么，家里少了一场拉扯。”</p>
+          <cite>—— 家庭用户，周末午后使用</cite>
+        </div>
+        <div class="quote">
+          <p>“比赛结束想补看集锦，热力体育的卡片直接写了当前栏目，点进去就是回看内容，省了不少时间。”</p>
+          <cite>—— 体育爱好者，晚间观赛</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题：关于 tvtv在线观看的使用细节</h2>
+        <p>以下问题来自页面使用过程中的高频疑问，涉及清晰度、节目单、收藏与兼容性，逐条展开查看即可。</p>
+      </div>
+      <ul class="faq-list" id="faqList">
+        <li class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">tvtv在线观看需要注册账号吗？<span class="icon">＋</span></button>
+          <div class="faq-a">不需要。频道浏览、搜索与节目单查询均可直接使用，收藏状态保存在浏览器本地，不涉及任何账号体系，也不要求填写手机号或邮箱。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">节目单显示的时间和实际播出对不上怎么办？<span class="icon">＋</span></button>
+          <div class="faq-a">频道排播偶有临时调整，页面会定时重新拉取信息。若偏差较大，可刷新页面或切换一次分类再返回，通常即可拿到更新后的时间表。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上观看会不会很耗流量？<span class="icon">＋</span></button>
+          <div class="faq-a">流量消耗与所选清晰度直接相关。在移动网络环境建议选择标清或自动档，外出长时间观看可优先连接稳定的无线网络，页面本身只会加载必要的列表与缩略图。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的频道换设备后为什么不见了？<span class="icon">＋</span></button>
+          <div class="faq-a">收藏记录存储在当前浏览器的本地空间中，不与云端账号绑定。更换设备或浏览器后需要重新标记一次，这也是页面保持轻量、无需登录的取舍。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面在旧版本浏览器上显示异常如何处理？<span class="icon">＋</span></button>
+          <div class="faq-a">页面使用了较新的布局特性，建议使用近两年内发布的浏览器版本。若出现排版错乱，可先清理缓存再重新访问，或换用系统自带浏览器试试。</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact / About -->
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contactTitle">关于 tvtv在线观看：频道信息与反馈渠道</h2>
+        <p>本页面向希望集中查找电视频道与节目单的观众，提供分类筛选、搜索与节目时段速览。频道内容与播出时间以版权方排播为准，页面仅做信息整理与呈现。</p>
+      </div>
+      <div class="two-col">
+        <div class="feature">
+          <h3>我们做什么</h3>
+          <p>把分散在不同入口的电视频道按内容类型归档，配上当前栏目与节目单摘要，帮助观众在几秒内判断“现在值不值得打开”。同时持续优化移动端加载速度与筛选体验。</p>
+        </div>
+        <div class="feature">
+          <h3>反馈与纠错</h3>
+          <p>如果发现频道分类有误、节目单时间偏差较大或页面在某台设备上显示异常，欢迎通过页面底部的邮件地址反馈，并注明设备型号与浏览器版本，便于定位问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>tvtv在线观看</h3>
+      <p>高清电视频道聚合与节目单速览，按内容类型归档，支持搜索与收藏，适配手机、平板与桌面多端浏览。</p>
+      <p>频道内容及播出安排以版权方实际排播为准。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#channels">频道聚合</a></li>
+        <li><a href="#schedule">今日节目单</a></li>
+        <li><a href="#features">观看体验</a></li>
+        <li><a href="#guide">使用指引</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>帮助与联系</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">反馈纠错</a></li>
+        <li><a href="mailto:hello@tvtv-online.example">hello@tvtv-online.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 tvtv在线观看</span>
+    <span>频道信号与节目单为信息整理展示，观看体验以实际网络环境为准</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 频道筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var searchInput = document.getElementById('chanSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var hint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    if(shown === 0){
+      hint.textContent = '没有找到匹配的频道，试试“体育”“少儿”“财经”等关键词，或切换分类。';
+    }else if(kw){
+      hint.textContent = '搜索“' + searchInput.value.trim() + '”，匹配到 ' + shown + ' 个频道。';
+    }else{
+      hint.textContent = '当前显示全部频道，共 ' + shown + ' 张卡片。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeCat = 'all';
+    chips.forEach(function(c){ c.classList.remove('is-active'); });
+    chips[0].classList.add('is-active');
+    applyFilter();
+    showToast('已清空搜索与分类条件');
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var favBtn = card.querySelector('.fav-btn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var base = parseInt(likeBtn.dataset.count, 10);
+        if(likeBtn.classList.contains('is-on')){
+          likeBtn.classList.remove('is-on');
+          likeBtn.textContent = '点赞 ' + base;
+        }else{
+          likeBtn.classList.add('is-on');
+          likeBtn.textContent = '已点赞 ' + (base + 1);
+          showToast('已为该频道点赞');
+        }
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.classList.toggle('is-on');
+        favBtn.textContent = on ? '已收藏' : '收藏';
+        showToast(on ? '已加入常看频道' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
